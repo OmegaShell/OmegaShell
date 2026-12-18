@@ -2,6 +2,31 @@
   <img src="assets/omega.svg" alt="OmegaShell logo" width="120" />
 </p>
 
+<!-- omega-platform-overview -->
+# Ω — OmegaShell
+
+### Multi-Blockchain RPC & MCP Platform Distribution
+
+OmegaShell is the distribution, integration and orchestration layer of the Omega ecosystem. It is designed to bring blockchain RPC infrastructure, MCP services, AI runtimes and independent Omega products together within a unified, self-hostable environment.
+
+## Development Scope
+
+- Unified installation and configuration
+- Product and container orchestration
+- Service lifecycle management
+- Shared infrastructure services
+- Resource monitoring and observability
+- Administration and commercial service integration.
+
+## Current Status
+
+Integration and installer development. OmegaShell is distinct from Omega AI, the independent intelligent interaction layer.
+
+[OmegaShell ecosystem](https://github.com/OmegaShell)
+
+---
+<!-- end omega-platform-overview -->
+
 # Ω — OmegaShell
 
 Integrated, self-hosted AI and blockchain platform. This repository is the distribution and integration layer, not the independent Omega AI agent.
