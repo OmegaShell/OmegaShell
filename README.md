@@ -3,9 +3,8 @@
 </p>
 
 <!-- omega-platform-overview -->
-# Ω — OmegaShell
-
-### Multi-Blockchain RPC & MCP Platform Distribution
+<h1 align="center">Ω — OmegaShell</h1>
+<p align="center"><strong>Multi-Blockchain RPC &amp; MCP Platform Distribution</strong></p>
 
 OmegaShell is the distribution, integration and orchestration layer of the Omega ecosystem. It is designed to bring blockchain RPC infrastructure, MCP services, AI runtimes and independent Omega products together within a unified, self-hostable environment.
 
@@ -24,14 +23,8 @@ Integration and installer development. OmegaShell is distinct from Omega AI, the
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
----
+
 <!-- end omega-platform-overview -->
-
-# Ω — OmegaShell
-
-Integrated, self-hosted AI and blockchain platform. This repository is the distribution and integration layer, not the independent Omega AI agent.
-
-The target architecture includes installation, configuration, orchestration, shared services, commercial services, administration and R&D integration. The installer and full integration are not yet complete.
 
 ## Products
 
@@ -48,5 +41,5 @@ The target architecture includes installation, configuration, orchestration, sha
 
 ## Research & development
 
-- [OmegaRnD](https://github.com/OmegaShell/OmegaRnD) (access required)
-- [VibeCraft](https://github.com/Hoopaad/VibeCraft)
+- [Omega Lab](https://github.com/OmegaShell/OmegaLab) (access required)
+- [VibeCraft](https://github.com/VibeCraft-World/VibeCraft)
