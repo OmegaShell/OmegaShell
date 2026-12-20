@@ -8,27 +8,23 @@
 
 OmegaShell is the distribution, integration and orchestration layer of the Omega ecosystem. It is designed to bring blockchain RPC infrastructure, MCP services, AI runtimes and independent Omega products together within a unified, self-hostable environment.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Existing gateway; new dashboard prototype** · ■■■□□ **3/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-3.svg" width="156" alt="Application — 3/6"/> **Application · 3/6** — Unified dashboard application
 
-Four-product baseline is published. Nine-product R&D dashboard and cross-product account/service wiring remain to be integrated.
+Four-product baseline published; new nine-product dashboard and connected services remain to be integrated.
 
 **Source strategy:** R&D publication: [rpcnode.ir](https://rpcnode.ir). Production acceptance is the product owner’s separate decision.
 
-**Next release gate:** Publish and test the nine-product R&D dashboard while preserving existing working routes.
+**Next step:** Publish and test the nine-product R&D dashboard while preserving existing working routes.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Development Scope
 
